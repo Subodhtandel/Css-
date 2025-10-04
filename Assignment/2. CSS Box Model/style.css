@@ -1,0 +1,89 @@
+.box{
+    width: 600px;
+    text-align: center;
+    background-color: rgb(26, 23, 33);
+    border: 2px solid black;
+    border-radius: 20px;
+    padding: 20px;
+    margin: 20px;
+    box-sizing: border-box;
+    box-shadow: 5px 5px 5px rgb(253, 0, 51);
+}
+.Name{
+    color: white;
+}
+
+.Profile-Picture{
+    text-align: center;
+    width: 200px;
+    border-radius: 20%;
+    border:3px solid rgb(201, 19, 16);
+    padding: 1px;
+    box-sizing: border-box;
+
+}
+.Follow-btn{
+    background-color:rgb(128, 0, 0);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size:x-large;
+}
+.Follow-btn:hover{
+    background-color:rgb(16, 90, 9);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px
+
+}
+body {
+ justify-content: center;
+ align-items: center;
+ display: flex;
+  height: auto;
+  width: auto;
+}
+.genres {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 5px;
+  cursor: pointer;
+  margin-bottom: var(--section-space);
+  color: rgb(240, 227, 227)  ;
+}
+.genre-tag {
+    display: flex;
+  background-color: rgb(228, 12, 12);
+  border: 1px solid rgba(223, 0, 0, 0.3);
+  padding: 3px 10px;
+  border-radius: 16px;
+  transform:translateX(-2px);
+  font-size: 11px;
+  font-weight: 500;
+  color: var(--text-lighter);
+  transition: all 0.2s ease;
+}
+.genres:hover{
+      transform: translateY(-2px);
+}
+.year {
+  font-family: 'Montserrat', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: gray;
+  margin-left: 8px;
+  opacity: 0.85;
+}
+.bio{
+    color:  rgb(236, 236, 236);
+}
+h4{
+    color: white;
+}
+.bio:hover{
+    box-shadow: 0 6px 12px
+    cornflowerblue
+}

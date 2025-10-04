@@ -1,0 +1,38 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.header, .footer {
+    padding: 20px;
+    background-color: #f1f1f1;
+    text-align: center;
+}
+
+.content-container {
+    display: flex;
+    flex: 1; 
+}
+.sidebar {
+    background-color: #d4e7f5;
+    padding: 20px;
+    flex: 0 0 200px; 
+}
+
+.main {
+    background-color: #e0f2d4;
+    padding: 20px;
+    flex: 1;
+}
+
+@media (max-width: 768px) {
+    .content-container {
+        flex-direction: column;
+    }
+    .sidebar {
+        flex: auto;
+    }
+}

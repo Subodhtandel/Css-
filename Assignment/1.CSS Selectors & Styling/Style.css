@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  /* background: url("endless-fighter-superman-um.jpg") no-repeat center center fixed;  */
+  background-size: cover;
+}
+
+#contact-form {
+  background-color: #f3f8ff;          
+  width: 350px;
+  margin: 50px auto;             
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+
+#contact-form label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: #333;
+}
+
+.form-field {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;           
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+#submit-btn {
+  background-color: #4f46e5;
+  color: #fff;
+  border: none;
+  padding: 12px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 10px;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+#submit-btn:hover {
+  background-color: #3730a3;
+}
